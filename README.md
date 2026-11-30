@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.7.0b2` (2026-11-06)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-29
 - **Assets in release**: 111
 
 ## Popularity
 
-- **Stars**: 15,428 · **Forks**: 4,189 · **Open issues**: 9,444 · **Contributors**: 716
+- **Stars**: 15,430 · **Forks**: 4,191 · **Open issues**: 9,446 · **Contributors**: 716
 
 ## Totals (cumulative)
 
-- **Releases**: 289 · **Merged PRs**: 9030 · **Open PRs**: 193 · **Closed issues**: 7120 · **Open issues**: 2324 · **Commits**: 27427
+- **Releases**: 289 · **Merged PRs**: 9034 · **Open PRs**: 199 · **Closed issues**: 7120 · **Open issues**: 2326 · **Commits**: 27431
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 176 | 64 | 50 | 33 | 243 |
-| last60d | 2026-09-30 | 5 | 290 | 72 | 83 | 43 | 442 |
-| 90d | 2026-08-31 | 8 | 369 | 80 | 112 | 52 | 534 |
-| last180d | 2026-06-02 | 19 | 581 | 98 | 171 | 74 | 729 |
-| 360d | 2025-12-04 | 34 | 1001 | 145 | 318 | 124 | 1236 |
-| last720d | 2024-12-09 | 70 | 1538 | 169 | 623 | 237 | 1198 |
+| 30d | 2026-10-31 | 3 | 170 | 71 | 50 | 34 | 248 |
+| last60d | 2026-10-01 | 5 | 288 | 79 | 83 | 45 | 447 |
+| 90d | 2026-09-01 | 8 | 370 | 87 | 112 | 54 | 539 |
+| last180d | 2026-06-03 | 19 | 583 | 105 | 170 | 76 | 734 |
+| 360d | 2025-12-05 | 34 | 1005 | 151 | 318 | 126 | 1241 |
+| last720d | 2024-12-10 | 70 | 1539 | 175 | 622 | 239 | 1200 |
 
 ## Release assets
 
@@ -190,4 +190,4 @@ Install metadata for jupyterlab lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:09:49Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:17:39Z._
