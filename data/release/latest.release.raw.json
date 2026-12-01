@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 11685,
       "digest": "sha256:3cb90322044bfce3970f776d835749390a04dbb55a1a309da2aecdb711df1a41",
-      "download_count": 27,
+      "download_count": 29,
       "created_at": "2026-11-06T14:01:13Z",
       "updated_at": "2026-11-06T14:01:13Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/asset_shas.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 17334944,
       "digest": "sha256:4261910ccf1ecad6e0b3ca0debe96d4fde9735bfc9707509c125aab850e06b81",
-      "download_count": 99,
+      "download_count": 100,
       "created_at": "2026-11-06T14:01:00Z",
       "updated_at": "2026-11-06T14:01:01Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-4.6.6-py3-none-any.whl"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 28406802,
       "digest": "sha256:5f6fbb409158167aeefb5781d6f0b228e24b493cb6e6f1320fb5bc8897acc223",
-      "download_count": 51,
+      "download_count": 52,
       "created_at": "2026-11-06T14:00:46Z",
       "updated_at": "2026-11-06T14:00:48Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-4.6.6.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 6068,
       "digest": "sha256:c654da72b6aae212bfb5ec297ee47a5101b60cbe278e33b543c80ff366583d31",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-06T14:00:58Z",
       "updated_at": "2026-11-06T14:00:59Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-audio-extension-4.6.6.tgz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 138521,
       "digest": "sha256:00b12c23211d26615b4d4ae2485fb4030099389945f604847c4b81532d6b6af1",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-06T14:00:48Z",
       "updated_at": "2026-11-06T14:00:49Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-debugger-4.6.6.tgz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 48292,
       "digest": "sha256:6faa84899b301a8a9ad4efddcfb3f46928aa648f87d6da84b8770d89d7efe6c3",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-06T14:00:13Z",
       "updated_at": "2026-11-06T14:00:14Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-docmanager-4.6.6.tgz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 67869,
       "digest": "sha256:55ba8548bbef5a2bf5b4a437069cf742bc7f33cbaf0ec7543079e893f36ac172",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-06T14:00:18Z",
       "updated_at": "2026-11-06T14:00:18Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-docregistry-4.6.6.tgz"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 139226,
       "digest": "sha256:d626939ee3f1fb6c5fc223790650306ea60c2a08d2d7f50d5a75a0191dbc7570",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-06T13:59:26Z",
       "updated_at": "2026-11-06T13:59:26Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-galata-5.6.6.tgz"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 20020,
       "digest": "sha256:6681da7b46eab60b828e27f2bd456dc5a1b79496538a8a8e9b39e917f8bdbd49",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-06T14:00:10Z",
       "updated_at": "2026-11-06T14:00:10Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-logconsole-4.6.6.tgz"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 17987,
       "digest": "sha256:6d2c5a782a967241f1d508d5aa76da72ba71bde940fca4e397793c053dee0dca",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-11-06T14:00:30Z",
       "updated_at": "2026-11-06T14:00:30Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-logconsole-extension-4.6.6.tgz"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 103537,
       "digest": "sha256:28d25a77689c6f89e14561539f43d61899a86cb588b6e85ee7a4f64a13e77a17",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-11-06T13:59:39Z",
       "updated_at": "2026-11-06T13:59:39Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-lsp-4.6.6.tgz"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 7543,
       "digest": "sha256:822b1b3bf7fbf54a63f4028ea1b7566f6d57d8bcdfa6281c7d0885fca757cd85",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-06T13:59:45Z",
       "updated_at": "2026-11-06T13:59:45Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-markedparser-extension-4.6.6.tgz"
@@ -2227,7 +2227,7 @@
       "state": "uploaded",
       "size": 6375,
       "digest": "sha256:7dfb30b8de884eec50a30940cfcb9abec445a46da8cd7cb6fbaaf857f4b16b95",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-06T13:59:50Z",
       "updated_at": "2026-11-06T13:59:51Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-mathjax-extension-4.6.6.tgz"
@@ -2659,7 +2659,7 @@
       "state": "uploaded",
       "size": 5796,
       "digest": "sha256:08d81af499cdfa6b75c1b0b0c27efb3759224f94c45487c23d6b1886de4883c9",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-06T14:00:41Z",
       "updated_at": "2026-11-06T14:00:42Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-pdf-extension-4.6.6.tgz"
@@ -2695,7 +2695,7 @@
       "state": "uploaded",
       "size": 17736,
       "digest": "sha256:ef653c2ebe2a08924ed3fd19cd075e0f6072e8a94bbcfcc873091949da3d3267",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-06T13:59:41Z",
       "updated_at": "2026-11-06T13:59:41Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-pluginmanager-4.6.6.tgz"
@@ -2947,7 +2947,7 @@
       "state": "uploaded",
       "size": 19902,
       "digest": "sha256:8ab2cbd8376c7fbd7b2808da055d9472f8d0ce90ffe683341308c34485b95640",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-06T14:00:40Z",
       "updated_at": "2026-11-06T14:00:40Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-running-extension-4.6.6.tgz"
@@ -3055,7 +3055,7 @@
       "state": "uploaded",
       "size": 51316,
       "digest": "sha256:e2dbbecc3421f09154ae3507289ea85d59f22653b956216cd514fbed1992430d",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-06T13:59:59Z",
       "updated_at": "2026-11-06T13:59:59Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-settingeditor-4.6.6.tgz"
@@ -3595,7 +3595,7 @@
       "state": "uploaded",
       "size": 31391,
       "digest": "sha256:0d43491e261e7719f081ddb5b23310c3ba426e1c2fef542bfd1a8e8c7ddcce64",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-06T14:00:11Z",
       "updated_at": "2026-11-06T14:00:11Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-toc-6.6.6.tgz"
@@ -3811,7 +3811,7 @@
       "state": "uploaded",
       "size": 225161,
       "digest": "sha256:7de8a47925a107d7ab3f6b3ede88aad7be1f70e75879d06a33a2e5a3a3261434",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-06T14:00:35Z",
       "updated_at": "2026-11-06T14:00:35Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-ui-components-4.6.6.tgz"
@@ -3991,7 +3991,7 @@
       "state": "uploaded",
       "size": 21381,
       "digest": "sha256:98f67daf2061d9594902cf80131fb34e18d795366be92e102d2ee7b3111e0742",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-06T14:00:36Z",
       "updated_at": "2026-11-06T14:00:36Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-workspaces-extension-4.6.6.tgz"
