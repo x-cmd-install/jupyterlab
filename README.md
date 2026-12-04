@@ -14,15 +14,15 @@ x install jupyterlab
 
 ## Code insight
 
-Total: **312,542** lines of code across **1875** files in the top 5 languages.
+Total: **314,688** lines of code across **1879** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 217,068 | 60,536 | 31,911 | 963 |
-| Json | 31,867 | 0 | 5 | 504 |
-| Tsx | 30,778 | 8,697 | 3,806 | 100 |
-| Python | 12,148 | 707 | 2,600 | 86 |
-| Css | 11,666 | 2,179 | 2,525 | 222 |
+| TypeScript | 219,054 | 60,643 | 32,095 | 967 |
+| Json | 31,871 | 0 | 5 | 504 |
+| Tsx | 30,856 | 8,714 | 3,809 | 100 |
+| Python | 12,179 | 708 | 2,606 | 86 |
+| Css | 11,707 | 2,183 | 2,534 | 222 |
 
 ## OpenSSF Scorecard
 
@@ -42,144 +42,144 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v4.7.0b3` (2026-11-06)
-- **Last commit**: 2026-12-02
+- **Latest**: `v4.7.0rc0` (2026-12-03)
+- **Last commit**: 2026-12-03
 - **Assets in release**: 111
 
 ## Popularity
 
-- **Stars**: 15,435 · **Forks**: 4,191 · **Open issues**: 9,447 · **Contributors**: 716
+- **Stars**: 15,436 · **Forks**: 4,196 · **Open issues**: 9,449 · **Contributors**: 716
 
 ## Totals (cumulative)
 
-- **Releases**: 290 · **Merged PRs**: 9055 · **Open PRs**: 193 · **Closed issues**: 7129 · **Open issues**: 2318 · **Commits**: 27446
+- **Releases**: 292 · **Merged PRs**: 9066 · **Open PRs**: 191 · **Closed issues**: 7129 · **Open issues**: 2320 · **Commits**: 27471
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 4 | 185 | 66 | 54 | 26 | 280 |
-| last60d | 2026-10-03 | 6 | 304 | 75 | 89 | 38 | 479 |
-| 90d | 2026-09-03 | 9 | 387 | 83 | 118 | 48 | 571 |
-| last180d | 2026-06-05 | 19 | 601 | 101 | 176 | 70 | 766 |
-| 360d | 2025-12-07 | 35 | 1023 | 144 | 324 | 119 | 1273 |
-| last720d | 2024-12-12 | 70 | 1556 | 169 | 626 | 229 | 1213 |
+| 30d | 2026-11-04 | 6 | 189 | 63 | 48 | 26 | 313 |
+| last60d | 2026-10-05 | 8 | 312 | 72 | 89 | 39 | 512 |
+| 90d | 2026-09-05 | 11 | 395 | 81 | 114 | 49 | 604 |
+| last180d | 2026-06-07 | 21 | 611 | 99 | 176 | 72 | 799 |
+| 360d | 2025-12-09 | 37 | 1030 | 142 | 323 | 120 | 1306 |
+| last720d | 2024-12-14 | 72 | 1566 | 167 | 623 | 231 | 1230 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [asset_shas.json](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/asset_shas.json) | 11.4 KiB | `other` |
-| [jupyterlab-4.6.6-py3-none-any.whl](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-4.6.6-py3-none-any.whl) | 16.5 MiB | `other` |
-| [jupyterlab-4.6.6.tar.gz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-4.6.6.tar.gz) | 27.1 MiB | `native/unknown` |
-| [jupyterlab-application-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-application-4.6.6.tgz) | 113.8 KiB | `native/unknown` |
-| [jupyterlab-application-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-application-extension-4.6.6.tgz) | 44.5 KiB | `native/unknown` |
-| [jupyterlab-apputils-4.7.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-apputils-4.7.6.tgz) | 202.2 KiB | `native/unknown` |
-| [jupyterlab-apputils-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-apputils-extension-4.6.6.tgz) | 90.8 KiB | `native/unknown` |
-| [jupyterlab-attachments-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-attachments-4.6.6.tgz) | 6.2 KiB | `native/unknown` |
-| [jupyterlab-audio-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-audio-extension-4.6.6.tgz) | 5.9 KiB | `native/unknown` |
-| [jupyterlab-buildutils-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-buildutils-4.6.6.tgz) | 85.3 KiB | `native/unknown` |
-| [jupyterlab-cell-toolbar-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-cell-toolbar-4.6.6.tgz) | 14.5 KiB | `native/unknown` |
-| [jupyterlab-cell-toolbar-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-cell-toolbar-extension-4.6.6.tgz) | 4.3 KiB | `native/unknown` |
-| [jupyterlab-cells-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-cells-4.6.6.tgz) | 84.3 KiB | `native/unknown` |
-| [jupyterlab-celltags-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-celltags-extension-4.6.6.tgz) | 6.7 KiB | `native/unknown` |
-| [jupyterlab-codeeditor-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-codeeditor-4.6.6.tgz) | 26.2 KiB | `native/unknown` |
-| [jupyterlab-codemirror-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-codemirror-4.6.6.tgz) | 105.2 KiB | `native/unknown` |
-| [jupyterlab-codemirror-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-codemirror-extension-4.6.6.tgz) | 17.4 KiB | `native/unknown` |
-| [jupyterlab-completer-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-completer-4.6.6.tgz) | 113.6 KiB | `native/unknown` |
-| [jupyterlab-completer-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-completer-extension-4.6.6.tgz) | 14.7 KiB | `native/unknown` |
-| [jupyterlab-console-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-console-4.6.6.tgz) | 43.6 KiB | `native/unknown` |
-| [jupyterlab-console-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-console-extension-4.6.6.tgz) | 29.1 KiB | `native/unknown` |
-| [jupyterlab-core-meta-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-core-meta-4.6.6.tgz) | 2.7 KiB | `native/unknown` |
-| [jupyterlab-coreutils-6.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-coreutils-6.6.6.tgz) | 30.1 KiB | `native/unknown` |
-| [jupyterlab-csvviewer-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-csvviewer-4.6.6.tgz) | 40.0 KiB | `native/unknown` |
-| [jupyterlab-csvviewer-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-csvviewer-extension-4.6.6.tgz) | 11.5 KiB | `native/unknown` |
-| [jupyterlab-debugger-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-debugger-4.6.6.tgz) | 135.3 KiB | `native/unknown` |
-| [jupyterlab-debugger-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-debugger-extension-4.6.6.tgz) | 35.3 KiB | `native/unknown` |
-| [jupyterlab-docmanager-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-docmanager-4.6.6.tgz) | 47.2 KiB | `native/unknown` |
-| [jupyterlab-docmanager-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-docmanager-extension-4.6.6.tgz) | 32.2 KiB | `native/unknown` |
-| [jupyterlab-docregistry-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-docregistry-4.6.6.tgz) | 66.3 KiB | `native/unknown` |
-| [jupyterlab-documentsearch-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-documentsearch-4.6.6.tgz) | 41.1 KiB | `native/unknown` |
-| [jupyterlab-documentsearch-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-documentsearch-extension-4.6.6.tgz) | 10.7 KiB | `native/unknown` |
-| [jupyterlab-extensionmanager-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-extensionmanager-4.6.6.tgz) | 27.1 KiB | `native/unknown` |
-| [jupyterlab-extensionmanager-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-extensionmanager-extension-4.6.6.tgz) | 5.4 KiB | `native/unknown` |
-| [jupyterlab-filebrowser-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-filebrowser-4.6.6.tgz) | 151.3 KiB | `native/unknown` |
-| [jupyterlab-filebrowser-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-filebrowser-extension-4.6.6.tgz) | 37.8 KiB | `native/unknown` |
-| [jupyterlab-fileeditor-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-fileeditor-4.6.6.tgz) | 27.9 KiB | `native/unknown` |
-| [jupyterlab-fileeditor-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-fileeditor-extension-4.6.6.tgz) | 40.2 KiB | `native/unknown` |
-| [jupyterlab-galata-5.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-galata-5.6.6.tgz) | 136.0 KiB | `native/unknown` |
-| [jupyterlab-help-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-help-extension-4.6.6.tgz) | 14.3 KiB | `native/unknown` |
-| [jupyterlab-htmlviewer-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-htmlviewer-4.6.6.tgz) | 8.1 KiB | `native/unknown` |
-| [jupyterlab-htmlviewer-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-htmlviewer-extension-4.6.6.tgz) | 5.7 KiB | `native/unknown` |
-| [jupyterlab-hub-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-hub-extension-4.6.6.tgz) | 5.0 KiB | `native/unknown` |
-| [jupyterlab-imageviewer-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-imageviewer-4.6.6.tgz) | 6.3 KiB | `native/unknown` |
-| [jupyterlab-imageviewer-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-imageviewer-extension-4.6.6.tgz) | 5.8 KiB | `native/unknown` |
-| [jupyterlab-inspector-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-inspector-4.6.6.tgz) | 10.9 KiB | `native/unknown` |
-| [jupyterlab-inspector-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-inspector-extension-4.6.6.tgz) | 6.8 KiB | `native/unknown` |
-| [jupyterlab-javascript-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-javascript-extension-4.6.6.tgz) | 2.9 KiB | `native/unknown` |
-| [jupyterlab-json-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-json-extension-4.6.6.tgz) | 10.6 KiB | `native/unknown` |
-| [jupyterlab-launcher-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-launcher-4.6.6.tgz) | 12.6 KiB | `native/unknown` |
-| [jupyterlab-launcher-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-launcher-extension-4.6.6.tgz) | 5.1 KiB | `native/unknown` |
-| [jupyterlab-logconsole-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-logconsole-4.6.6.tgz) | 19.6 KiB | `native/unknown` |
-| [jupyterlab-logconsole-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-logconsole-extension-4.6.6.tgz) | 17.6 KiB | `native/unknown` |
-| [jupyterlab-lsp-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-lsp-4.6.6.tgz) | 101.1 KiB | `native/unknown` |
-| [jupyterlab-lsp-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-lsp-extension-4.6.6.tgz) | 18.9 KiB | `native/unknown` |
-| [jupyterlab-mainmenu-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-mainmenu-4.6.6.tgz) | 11.7 KiB | `native/unknown` |
-| [jupyterlab-mainmenu-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-mainmenu-extension-4.6.6.tgz) | 24.7 KiB | `native/unknown` |
-| [jupyterlab-markdownviewer-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-markdownviewer-4.6.6.tgz) | 13.1 KiB | `native/unknown` |
-| [jupyterlab-markdownviewer-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-markdownviewer-extension-4.6.6.tgz) | 5.9 KiB | `native/unknown` |
-| [jupyterlab-markedparser-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-markedparser-extension-4.6.6.tgz) | 7.4 KiB | `native/unknown` |
-| [jupyterlab-mathjax-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-mathjax-extension-4.6.6.tgz) | 6.2 KiB | `native/unknown` |
-| [jupyterlab-mermaid-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-mermaid-4.6.6.tgz) | 19.1 KiB | `native/unknown` |
-| [jupyterlab-mermaid-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-mermaid-extension-4.6.6.tgz) | 3.8 KiB | `native/unknown` |
-| [jupyterlab-metadataform-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-metadataform-4.6.6.tgz) | 15.9 KiB | `native/unknown` |
-| [jupyterlab-metadataform-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-metadataform-extension-4.6.6.tgz) | 6.9 KiB | `native/unknown` |
-| [jupyterlab-metapackage-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-metapackage-4.6.6.tgz) | 1.7 KiB | `native/unknown` |
-| [jupyterlab-nbconvert-css-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-nbconvert-css-4.6.6.tgz) | 45.7 KiB | `native/unknown` |
-| [jupyterlab-nbformat-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-nbformat-4.6.6.tgz) | 4.9 KiB | `native/unknown` |
-| [jupyterlab-notebook-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-notebook-4.6.6.tgz) | 270.4 KiB | `native/unknown` |
-| [jupyterlab-notebook-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-notebook-extension-4.6.6.tgz) | 86.2 KiB | `native/unknown` |
-| [jupyterlab-observables-5.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-observables-5.6.6.tgz) | 21.9 KiB | `native/unknown` |
-| [jupyterlab-outputarea-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-outputarea-4.6.6.tgz) | 42.0 KiB | `native/unknown` |
-| [jupyterlab-pdf-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-pdf-extension-4.6.6.tgz) | 5.7 KiB | `native/unknown` |
-| [jupyterlab-pluginmanager-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-pluginmanager-4.6.6.tgz) | 17.3 KiB | `native/unknown` |
-| [jupyterlab-pluginmanager-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-pluginmanager-extension-4.6.6.tgz) | 4.7 KiB | `native/unknown` |
-| [jupyterlab-property-inspector-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-property-inspector-4.6.6.tgz) | 6.4 KiB | `native/unknown` |
-| [jupyterlab-rendermime-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-rendermime-4.6.6.tgz) | 74.8 KiB | `native/unknown` |
-| [jupyterlab-rendermime-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-rendermime-extension-4.6.6.tgz) | 4.3 KiB | `native/unknown` |
-| [jupyterlab-rendermime-interfaces-3.14.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-rendermime-interfaces-3.14.6.tgz) | 7.6 KiB | `native/unknown` |
-| [jupyterlab-running-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-running-4.6.6.tgz) | 25.2 KiB | `native/unknown` |
-| [jupyterlab-running-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-running-extension-4.6.6.tgz) | 19.4 KiB | `native/unknown` |
-| [jupyterlab-services-7.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-services-7.6.6.tgz) | 249.3 KiB | `native/unknown` |
-| [jupyterlab-services-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-services-extension-4.6.6.tgz) | 5.2 KiB | `native/unknown` |
-| [jupyterlab-settingeditor-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-settingeditor-4.6.6.tgz) | 50.1 KiB | `native/unknown` |
-| [jupyterlab-settingeditor-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-settingeditor-extension-4.6.6.tgz) | 15.9 KiB | `native/unknown` |
-| [jupyterlab-settingregistry-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-settingregistry-4.6.6.tgz) | 38.3 KiB | `native/unknown` |
-| [jupyterlab-shortcuts-extension-5.4.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-shortcuts-extension-5.4.6.tgz) | 59.2 KiB | `native/unknown` |
-| [jupyterlab-statedb-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-statedb-4.6.6.tgz) | 17.0 KiB | `native/unknown` |
-| [jupyterlab-statusbar-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-statusbar-4.6.6.tgz) | 14.8 KiB | `native/unknown` |
-| [jupyterlab-statusbar-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-statusbar-extension-4.6.6.tgz) | 3.6 KiB | `native/unknown` |
-| [jupyterlab-template-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-template-4.6.6.tgz) | 948 B | `native/unknown` |
-| [jupyterlab-terminal-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-terminal-4.6.6.tgz) | 19.5 KiB | `native/unknown` |
-| [jupyterlab-terminal-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-terminal-extension-4.6.6.tgz) | 22.1 KiB | `native/unknown` |
-| [jupyterlab-testing-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-testing-4.6.6.tgz) | 27.3 KiB | `native/unknown` |
-| [jupyterlab-testutils-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-testutils-4.6.6.tgz) | 3.4 KiB | `native/unknown` |
-| [jupyterlab-theme-dark-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-theme-dark-extension-4.6.6.tgz) | 6.9 KiB | `native/unknown` |
-| [jupyterlab-theme-dark-high-contrast-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-theme-dark-high-contrast-extension-4.6.6.tgz) | 6.9 KiB | `native/unknown` |
-| [jupyterlab-theme-light-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-theme-light-extension-4.6.6.tgz) | 6.3 KiB | `native/unknown` |
-| [jupyterlab-toc-6.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-toc-6.6.6.tgz) | 30.7 KiB | `native/unknown` |
-| [jupyterlab-toc-extension-6.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-toc-extension-6.6.6.tgz) | 8.6 KiB | `native/unknown` |
-| [jupyterlab-tooltip-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-tooltip-4.6.6.tgz) | 6.2 KiB | `native/unknown` |
-| [jupyterlab-tooltip-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-tooltip-extension-4.6.6.tgz) | 6.8 KiB | `native/unknown` |
-| [jupyterlab-translation-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-translation-4.6.6.tgz) | 18.5 KiB | `native/unknown` |
-| [jupyterlab-translation-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-translation-extension-4.6.6.tgz) | 5.9 KiB | `native/unknown` |
-| [jupyterlab-ui-components-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-ui-components-4.6.6.tgz) | 219.9 KiB | `native/unknown` |
-| [jupyterlab-ui-components-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-ui-components-extension-4.6.6.tgz) | 1.9 KiB | `native/unknown` |
-| [jupyterlab-vega5-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-vega5-extension-4.6.6.tgz) | 5.8 KiB | `native/unknown` |
-| [jupyterlab-video-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-video-extension-4.6.6.tgz) | 5.8 KiB | `native/unknown` |
-| [jupyterlab-workspaces-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-workspaces-4.6.6.tgz) | 4.2 KiB | `native/unknown` |
-| [jupyterlab-workspaces-extension-4.6.6.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/jupyterlab-workspaces-extension-4.6.6.tgz) | 20.9 KiB | `native/unknown` |
-| [metadata.json](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.6/metadata.json) | 331 B | `other` |
+| [asset_shas.json](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/asset_shas.json) | 11.4 KiB | `other` |
+| [jupyterlab-4.6.7-py3-none-any.whl](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-4.6.7-py3-none-any.whl) | 16.5 MiB | `other` |
+| [jupyterlab-4.6.7.tar.gz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-4.6.7.tar.gz) | 27.1 MiB | `native/unknown` |
+| [jupyterlab-application-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-application-4.6.7.tgz) | 113.8 KiB | `native/unknown` |
+| [jupyterlab-application-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-application-extension-4.6.7.tgz) | 46.3 KiB | `native/unknown` |
+| [jupyterlab-apputils-4.7.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-apputils-4.7.7.tgz) | 205.8 KiB | `native/unknown` |
+| [jupyterlab-apputils-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-apputils-extension-4.6.7.tgz) | 91.1 KiB | `native/unknown` |
+| [jupyterlab-attachments-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-attachments-4.6.7.tgz) | 6.2 KiB | `native/unknown` |
+| [jupyterlab-audio-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-audio-extension-4.6.7.tgz) | 5.9 KiB | `native/unknown` |
+| [jupyterlab-buildutils-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-buildutils-4.6.7.tgz) | 85.4 KiB | `native/unknown` |
+| [jupyterlab-cell-toolbar-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-cell-toolbar-4.6.7.tgz) | 14.5 KiB | `native/unknown` |
+| [jupyterlab-cell-toolbar-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-cell-toolbar-extension-4.6.7.tgz) | 4.3 KiB | `native/unknown` |
+| [jupyterlab-cells-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-cells-4.6.7.tgz) | 84.4 KiB | `native/unknown` |
+| [jupyterlab-celltags-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-celltags-extension-4.6.7.tgz) | 6.7 KiB | `native/unknown` |
+| [jupyterlab-codeeditor-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-codeeditor-4.6.7.tgz) | 26.2 KiB | `native/unknown` |
+| [jupyterlab-codemirror-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-codemirror-4.6.7.tgz) | 105.3 KiB | `native/unknown` |
+| [jupyterlab-codemirror-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-codemirror-extension-4.6.7.tgz) | 17.4 KiB | `native/unknown` |
+| [jupyterlab-completer-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-completer-4.6.7.tgz) | 114.9 KiB | `native/unknown` |
+| [jupyterlab-completer-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-completer-extension-4.6.7.tgz) | 14.7 KiB | `native/unknown` |
+| [jupyterlab-console-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-console-4.6.7.tgz) | 44.2 KiB | `native/unknown` |
+| [jupyterlab-console-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-console-extension-4.6.7.tgz) | 31.3 KiB | `native/unknown` |
+| [jupyterlab-core-meta-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-core-meta-4.6.7.tgz) | 2.7 KiB | `native/unknown` |
+| [jupyterlab-coreutils-6.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-coreutils-6.6.7.tgz) | 30.1 KiB | `native/unknown` |
+| [jupyterlab-csvviewer-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-csvviewer-4.6.7.tgz) | 40.0 KiB | `native/unknown` |
+| [jupyterlab-csvviewer-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-csvviewer-extension-4.6.7.tgz) | 11.5 KiB | `native/unknown` |
+| [jupyterlab-debugger-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-debugger-4.6.7.tgz) | 135.5 KiB | `native/unknown` |
+| [jupyterlab-debugger-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-debugger-extension-4.6.7.tgz) | 35.4 KiB | `native/unknown` |
+| [jupyterlab-docmanager-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-docmanager-4.6.7.tgz) | 47.2 KiB | `native/unknown` |
+| [jupyterlab-docmanager-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-docmanager-extension-4.6.7.tgz) | 32.2 KiB | `native/unknown` |
+| [jupyterlab-docregistry-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-docregistry-4.6.7.tgz) | 66.8 KiB | `native/unknown` |
+| [jupyterlab-documentsearch-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-documentsearch-4.6.7.tgz) | 41.1 KiB | `native/unknown` |
+| [jupyterlab-documentsearch-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-documentsearch-extension-4.6.7.tgz) | 10.7 KiB | `native/unknown` |
+| [jupyterlab-extensionmanager-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-extensionmanager-4.6.7.tgz) | 27.5 KiB | `native/unknown` |
+| [jupyterlab-extensionmanager-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-extensionmanager-extension-4.6.7.tgz) | 5.4 KiB | `native/unknown` |
+| [jupyterlab-filebrowser-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-filebrowser-4.6.7.tgz) | 152.2 KiB | `native/unknown` |
+| [jupyterlab-filebrowser-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-filebrowser-extension-4.6.7.tgz) | 39.1 KiB | `native/unknown` |
+| [jupyterlab-fileeditor-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-fileeditor-4.6.7.tgz) | 27.9 KiB | `native/unknown` |
+| [jupyterlab-fileeditor-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-fileeditor-extension-4.6.7.tgz) | 40.2 KiB | `native/unknown` |
+| [jupyterlab-galata-5.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-galata-5.6.7.tgz) | 136.0 KiB | `native/unknown` |
+| [jupyterlab-help-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-help-extension-4.6.7.tgz) | 14.3 KiB | `native/unknown` |
+| [jupyterlab-htmlviewer-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-htmlviewer-4.6.7.tgz) | 10.7 KiB | `native/unknown` |
+| [jupyterlab-htmlviewer-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-htmlviewer-extension-4.6.7.tgz) | 5.7 KiB | `native/unknown` |
+| [jupyterlab-hub-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-hub-extension-4.6.7.tgz) | 5.0 KiB | `native/unknown` |
+| [jupyterlab-imageviewer-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-imageviewer-4.6.7.tgz) | 6.3 KiB | `native/unknown` |
+| [jupyterlab-imageviewer-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-imageviewer-extension-4.6.7.tgz) | 5.8 KiB | `native/unknown` |
+| [jupyterlab-inspector-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-inspector-4.6.7.tgz) | 11.0 KiB | `native/unknown` |
+| [jupyterlab-inspector-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-inspector-extension-4.6.7.tgz) | 6.8 KiB | `native/unknown` |
+| [jupyterlab-javascript-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-javascript-extension-4.6.7.tgz) | 2.9 KiB | `native/unknown` |
+| [jupyterlab-json-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-json-extension-4.6.7.tgz) | 10.6 KiB | `native/unknown` |
+| [jupyterlab-launcher-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-launcher-4.6.7.tgz) | 12.6 KiB | `native/unknown` |
+| [jupyterlab-launcher-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-launcher-extension-4.6.7.tgz) | 5.1 KiB | `native/unknown` |
+| [jupyterlab-logconsole-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-logconsole-4.6.7.tgz) | 19.5 KiB | `native/unknown` |
+| [jupyterlab-logconsole-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-logconsole-extension-4.6.7.tgz) | 17.6 KiB | `native/unknown` |
+| [jupyterlab-lsp-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-lsp-4.6.7.tgz) | 101.1 KiB | `native/unknown` |
+| [jupyterlab-lsp-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-lsp-extension-4.6.7.tgz) | 18.9 KiB | `native/unknown` |
+| [jupyterlab-mainmenu-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-mainmenu-4.6.7.tgz) | 11.7 KiB | `native/unknown` |
+| [jupyterlab-mainmenu-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-mainmenu-extension-4.6.7.tgz) | 24.7 KiB | `native/unknown` |
+| [jupyterlab-markdownviewer-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-markdownviewer-4.6.7.tgz) | 13.1 KiB | `native/unknown` |
+| [jupyterlab-markdownviewer-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-markdownviewer-extension-4.6.7.tgz) | 6.1 KiB | `native/unknown` |
+| [jupyterlab-markedparser-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-markedparser-extension-4.6.7.tgz) | 7.4 KiB | `native/unknown` |
+| [jupyterlab-mathjax-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-mathjax-extension-4.6.7.tgz) | 6.2 KiB | `native/unknown` |
+| [jupyterlab-mermaid-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-mermaid-4.6.7.tgz) | 23.3 KiB | `native/unknown` |
+| [jupyterlab-mermaid-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-mermaid-extension-4.6.7.tgz) | 3.8 KiB | `native/unknown` |
+| [jupyterlab-metadataform-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-metadataform-4.6.7.tgz) | 15.9 KiB | `native/unknown` |
+| [jupyterlab-metadataform-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-metadataform-extension-4.6.7.tgz) | 6.9 KiB | `native/unknown` |
+| [jupyterlab-metapackage-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-metapackage-4.6.7.tgz) | 1.7 KiB | `native/unknown` |
+| [jupyterlab-nbconvert-css-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-nbconvert-css-4.6.7.tgz) | 45.7 KiB | `native/unknown` |
+| [jupyterlab-nbformat-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-nbformat-4.6.7.tgz) | 4.9 KiB | `native/unknown` |
+| [jupyterlab-notebook-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-notebook-4.6.7.tgz) | 277.9 KiB | `native/unknown` |
+| [jupyterlab-notebook-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-notebook-extension-4.6.7.tgz) | 86.3 KiB | `native/unknown` |
+| [jupyterlab-observables-5.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-observables-5.6.7.tgz) | 21.9 KiB | `native/unknown` |
+| [jupyterlab-outputarea-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-outputarea-4.6.7.tgz) | 42.0 KiB | `native/unknown` |
+| [jupyterlab-pdf-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-pdf-extension-4.6.7.tgz) | 5.7 KiB | `native/unknown` |
+| [jupyterlab-pluginmanager-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-pluginmanager-4.6.7.tgz) | 17.3 KiB | `native/unknown` |
+| [jupyterlab-pluginmanager-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-pluginmanager-extension-4.6.7.tgz) | 4.7 KiB | `native/unknown` |
+| [jupyterlab-property-inspector-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-property-inspector-4.6.7.tgz) | 6.4 KiB | `native/unknown` |
+| [jupyterlab-rendermime-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-rendermime-4.6.7.tgz) | 75.3 KiB | `native/unknown` |
+| [jupyterlab-rendermime-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-rendermime-extension-4.6.7.tgz) | 4.3 KiB | `native/unknown` |
+| [jupyterlab-rendermime-interfaces-3.14.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-rendermime-interfaces-3.14.7.tgz) | 7.6 KiB | `native/unknown` |
+| [jupyterlab-running-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-running-4.6.7.tgz) | 25.2 KiB | `native/unknown` |
+| [jupyterlab-running-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-running-extension-4.6.7.tgz) | 19.4 KiB | `native/unknown` |
+| [jupyterlab-services-7.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-services-7.6.7.tgz) | 250.0 KiB | `native/unknown` |
+| [jupyterlab-services-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-services-extension-4.6.7.tgz) | 5.2 KiB | `native/unknown` |
+| [jupyterlab-settingeditor-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-settingeditor-4.6.7.tgz) | 50.3 KiB | `native/unknown` |
+| [jupyterlab-settingeditor-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-settingeditor-extension-4.6.7.tgz) | 17.1 KiB | `native/unknown` |
+| [jupyterlab-settingregistry-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-settingregistry-4.6.7.tgz) | 38.3 KiB | `native/unknown` |
+| [jupyterlab-shortcuts-extension-5.4.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-shortcuts-extension-5.4.7.tgz) | 59.2 KiB | `native/unknown` |
+| [jupyterlab-statedb-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-statedb-4.6.7.tgz) | 17.0 KiB | `native/unknown` |
+| [jupyterlab-statusbar-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-statusbar-4.6.7.tgz) | 14.8 KiB | `native/unknown` |
+| [jupyterlab-statusbar-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-statusbar-extension-4.6.7.tgz) | 3.6 KiB | `native/unknown` |
+| [jupyterlab-template-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-template-4.6.7.tgz) | 948 B | `native/unknown` |
+| [jupyterlab-terminal-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-terminal-4.6.7.tgz) | 19.5 KiB | `native/unknown` |
+| [jupyterlab-terminal-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-terminal-extension-4.6.7.tgz) | 22.1 KiB | `native/unknown` |
+| [jupyterlab-testing-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-testing-4.6.7.tgz) | 27.3 KiB | `native/unknown` |
+| [jupyterlab-testutils-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-testutils-4.6.7.tgz) | 3.4 KiB | `native/unknown` |
+| [jupyterlab-theme-dark-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-theme-dark-extension-4.6.7.tgz) | 6.9 KiB | `native/unknown` |
+| [jupyterlab-theme-dark-high-contrast-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-theme-dark-high-contrast-extension-4.6.7.tgz) | 6.9 KiB | `native/unknown` |
+| [jupyterlab-theme-light-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-theme-light-extension-4.6.7.tgz) | 6.3 KiB | `native/unknown` |
+| [jupyterlab-toc-6.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-toc-6.6.7.tgz) | 30.6 KiB | `native/unknown` |
+| [jupyterlab-toc-extension-6.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-toc-extension-6.6.7.tgz) | 8.6 KiB | `native/unknown` |
+| [jupyterlab-tooltip-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-tooltip-4.6.7.tgz) | 6.2 KiB | `native/unknown` |
+| [jupyterlab-tooltip-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-tooltip-extension-4.6.7.tgz) | 6.8 KiB | `native/unknown` |
+| [jupyterlab-translation-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-translation-4.6.7.tgz) | 18.5 KiB | `native/unknown` |
+| [jupyterlab-translation-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-translation-extension-4.6.7.tgz) | 5.9 KiB | `native/unknown` |
+| [jupyterlab-ui-components-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-ui-components-4.6.7.tgz) | 221.2 KiB | `native/unknown` |
+| [jupyterlab-ui-components-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-ui-components-extension-4.6.7.tgz) | 1.9 KiB | `native/unknown` |
+| [jupyterlab-vega5-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-vega5-extension-4.6.7.tgz) | 6.8 KiB | `native/unknown` |
+| [jupyterlab-video-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-video-extension-4.6.7.tgz) | 5.8 KiB | `native/unknown` |
+| [jupyterlab-workspaces-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-workspaces-4.6.7.tgz) | 4.2 KiB | `native/unknown` |
+| [jupyterlab-workspaces-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-workspaces-extension-4.6.7.tgz) | 20.9 KiB | `native/unknown` |
+| [metadata.json](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/metadata.json) | 331 B | `other` |
 
 ## Improve this data
 
@@ -190,4 +190,4 @@ Install metadata for jupyterlab lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:15:16Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:08:55Z._
