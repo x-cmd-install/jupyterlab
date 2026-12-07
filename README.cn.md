@@ -48,22 +48,22 @@ x install jupyterlab
 
 ## 流行度
 
-- **Star**: 15,440 · **Fork**: 4,202 · **开放 issue**: 9,450 · **贡献者**: 716
+- **Star**: 15,443 · **Fork**: 4,202 · **开放 issue**: 9,450 · **贡献者**: 716
 
 ## 累计统计
 
-- **发布数**: 292 · **已合并 PR**: 9068 · **开放 PR**: 200 · **已关闭 issue**: 7131 · **开放 issue**: 2319 · **提交数**: 27473
+- **发布数**: 292 · **已合并 PR**: 9068 · **开放 PR**: 202 · **已关闭 issue**: 7131 · **开放 issue**: 2319 · **提交数**: 27473
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 6 | 167 | 71 | 42 | 26 | 221 |
-| last60d | 2026-10-07 | 8 | 309 | 81 | 88 | 39 | 497 |
-| 90d | 2026-09-07 | 11 | 395 | 88 | 114 | 50 | 578 |
-| last180d | 2026-06-09 | 21 | 604 | 108 | 174 | 72 | 781 |
-| 360d | 2025-12-11 | 37 | 1026 | 151 | 320 | 121 | 1292 |
-| last720d | 2024-12-16 | 72 | 1566 | 176 | 622 | 232 | 1232 |
+| 30d | 2026-11-07 | 4 | 163 | 72 | 39 | 26 | 221 |
+| last60d | 2026-10-08 | 8 | 306 | 82 | 86 | 38 | 497 |
+| 90d | 2026-09-08 | 11 | 393 | 90 | 114 | 50 | 578 |
+| last180d | 2026-06-10 | 21 | 599 | 110 | 172 | 72 | 781 |
+| 360d | 2025-12-12 | 37 | 1026 | 153 | 320 | 119 | 1292 |
+| last720d | 2024-12-17 | 72 | 1564 | 178 | 622 | 232 | 1232 |
 
 ## Release 资产
 
@@ -181,6 +181,22 @@ x install jupyterlab
 | [jupyterlab-workspaces-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-workspaces-extension-4.6.7.tgz) | 20.9 KiB | `native/unknown` |
 | [metadata.json](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/metadata.json) | 331 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/jupyterlab) 上共有 **48** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**38** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `4.4.10+~3.1.0+~0.16.6+~cs1.4.4` | ⚠️ outdated |
+| Debian 14 | `4.4.10+~3.1.0+~0.16.6+~cs1.4.4` | ⚠️ outdated |
+| Debian 13 | `4.0.11+~cs11.25.27` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.0.11+~cs11.25.27` | ⚠️ outdated |
+| Arch | `4.6.7` | ✅ latest |
+| Homebrew | `4.6.7` | ✅ latest |
+| Fedora rawhide | `4.6.6` | ⚠️ outdated |
+| Void | `4.6.6` | ⚠️ outdated |
+| Alpine edge | `4.5.8` | ⚠️ outdated |
+
 ## 改进这些数据
 
 jupyterlab 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `jupyterlab` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -190,4 +206,4 @@ jupyterlab 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T09:16:52Z._
+_数据快照: `data/card/261207.yml` · 2026-12-07T09:25:41Z._
