@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.7.0rc0` (2026-12-03)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-08
 - **Assets in release**: 111
 
 ## Popularity
 
-- **Stars**: 15,443 · **Forks**: 4,202 · **Open issues**: 9,450 · **Contributors**: 716
+- **Stars**: 15,444 · **Forks**: 4,208 · **Open issues**: 9,451 · **Contributors**: 716
 
 ## Totals (cumulative)
 
-- **Releases**: 292 · **Merged PRs**: 9068 · **Open PRs**: 202 · **Closed issues**: 7131 · **Open issues**: 2319 · **Commits**: 27473
+- **Releases**: 292 · **Merged PRs**: 9071 · **Open PRs**: 208 · **Closed issues**: 7132 · **Open issues**: 2319 · **Commits**: 27475
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 4 | 163 | 72 | 39 | 26 | 221 |
-| last60d | 2026-10-08 | 8 | 306 | 82 | 86 | 38 | 497 |
-| 90d | 2026-09-08 | 11 | 393 | 90 | 114 | 50 | 578 |
-| last180d | 2026-06-10 | 21 | 599 | 110 | 172 | 72 | 781 |
-| 360d | 2025-12-12 | 37 | 1026 | 153 | 320 | 119 | 1292 |
-| last720d | 2024-12-17 | 72 | 1564 | 178 | 622 | 232 | 1232 |
+| 30d | 2026-11-08 | 4 | 164 | 77 | 40 | 26 | 223 |
+| last60d | 2026-10-09 | 8 | 305 | 88 | 85 | 37 | 499 |
+| 90d | 2026-09-09 | 11 | 394 | 96 | 115 | 49 | 580 |
+| last180d | 2026-06-11 | 20 | 596 | 115 | 173 | 71 | 783 |
+| 360d | 2025-12-13 | 37 | 1029 | 159 | 321 | 118 | 1294 |
+| last720d | 2024-12-18 | 72 | 1559 | 184 | 620 | 232 | 1232 |
 
 ## Release assets
 
@@ -181,22 +181,6 @@ Lowest-scoring checks:
 | [jupyterlab-workspaces-extension-4.6.7.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-workspaces-extension-4.6.7.tgz) | 20.9 KiB | `native/unknown` |
 | [metadata.json](https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/metadata.json) | 331 B | `other` |
 
-## Distribution status
-
-Reported by **48** distros on [repology.org](https://repology.org/project/jupyterlab). **3** are ✅ on the latest upstream release, **38** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.4.10+~3.1.0+~0.16.6+~cs1.4.4` | ⚠️ outdated |
-| Debian 14 | `4.4.10+~3.1.0+~0.16.6+~cs1.4.4` | ⚠️ outdated |
-| Debian 13 | `4.0.11+~cs11.25.27` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `4.0.11+~cs11.25.27` | ⚠️ outdated |
-| Arch | `4.6.7` | ✅ latest |
-| Homebrew | `4.6.7` | ✅ latest |
-| Fedora rawhide | `4.6.6` | ⚠️ outdated |
-| Void | `4.6.6` | ⚠️ outdated |
-| Alpine edge | `4.5.8` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for jupyterlab lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jupyterlab` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -206,4 +190,4 @@ Install metadata for jupyterlab lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:25:39Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:28:27Z._
