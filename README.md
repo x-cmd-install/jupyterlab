@@ -14,13 +14,13 @@ x install jupyterlab
 
 ## Code insight
 
-Total: **314,731** lines of code across **1879** files in the top 5 languages.
+Total: **315,023** lines of code across **1879** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 219,087 | 60,644 | 32,099 | 967 |
+| TypeScript | 219,359 | 60,644 | 32,148 | 967 |
 | Json | 31,881 | 0 | 5 | 504 |
-| Tsx | 30,856 | 8,714 | 3,809 | 100 |
+| Tsx | 30,876 | 8,717 | 3,810 | 100 |
 | Python | 12,179 | 708 | 2,606 | 86 |
 | Css | 11,707 | 2,183 | 2,534 | 222 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.7.0rc0` (2026-12-03)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 - **Assets in release**: 111
 
 ## Popularity
 
-- **Stars**: 15,444 · **Forks**: 4,208 · **Open issues**: 9,451 · **Contributors**: 716
+- **Stars**: 15,447 · **Forks**: 4,212 · **Open issues**: 9,452 · **Contributors**: 718
 
 ## Totals (cumulative)
 
-- **Releases**: 292 · **Merged PRs**: 9071 · **Open PRs**: 208 · **Closed issues**: 7132 · **Open issues**: 2319 · **Commits**: 27475
+- **Releases**: 292 · **Merged PRs**: 9080 · **Open PRs**: 211 · **Closed issues**: 7135 · **Open issues**: 2317 · **Commits**: 27481
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 4 | 164 | 77 | 40 | 26 | 223 |
-| last60d | 2026-10-09 | 8 | 305 | 88 | 85 | 37 | 499 |
-| 90d | 2026-09-09 | 11 | 394 | 96 | 115 | 49 | 580 |
-| last180d | 2026-06-11 | 20 | 596 | 115 | 173 | 71 | 783 |
-| 360d | 2025-12-13 | 37 | 1029 | 159 | 321 | 118 | 1294 |
-| last720d | 2024-12-18 | 72 | 1559 | 184 | 620 | 232 | 1232 |
+| 30d | 2026-11-09 | 4 | 166 | 77 | 40 | 25 | 231 |
+| last60d | 2026-10-10 | 8 | 313 | 91 | 85 | 37 | 507 |
+| 90d | 2026-09-10 | 11 | 399 | 99 | 114 | 48 | 588 |
+| last180d | 2026-06-12 | 20 | 604 | 118 | 173 | 71 | 791 |
+| 360d | 2025-12-14 | 37 | 1037 | 162 | 322 | 118 | 1302 |
+| last720d | 2024-12-19 | 70 | 1568 | 187 | 623 | 230 | 1232 |
 
 ## Release assets
 
@@ -190,4 +190,4 @@ Install metadata for jupyterlab lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:28:27Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:19:26Z._
