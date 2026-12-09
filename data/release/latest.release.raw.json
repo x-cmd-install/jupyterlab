@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 11685,
       "digest": "sha256:cc7b6760ab452638e7695b98b50f780f1bf82dd23983c6e84a6ea15a9f29f231",
-      "download_count": 20,
+      "download_count": 23,
       "created_at": "2026-12-03T17:47:49Z",
       "updated_at": "2026-12-03T17:47:50Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/asset_shas.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 17348198,
       "digest": "sha256:82e0cf5e5b6e84783712a72248439089f8405f3d78ccae02f3a4e38d63584af3",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-12-03T17:46:52Z",
       "updated_at": "2026-12-03T17:46:54Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-4.6.7-py3-none-any.whl"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 28432140,
       "digest": "sha256:59fb3e05fbb1b3ec17f0c87c7bc6123777074b9d1447b60fa094ec67e0e0072f",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-12-03T17:47:05Z",
       "updated_at": "2026-12-03T17:47:07Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-4.6.7.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 45257,
       "digest": "sha256:e35ae7fb217cca7a97f5431428482357791c4c5348696565de8c554c2d5cc7ff",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-03T17:46:36Z",
       "updated_at": "2026-12-03T17:46:36Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-console-4.6.7.tgz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 32046,
       "digest": "sha256:10e84b776c2c94ac84b860cd400d347129dba7e7d774e6f4353d2e5c600aa14c",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-03T17:46:28Z",
       "updated_at": "2026-12-03T17:46:28Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-console-extension-4.6.7.tgz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 138705,
       "digest": "sha256:4913b3aede70398d99af6097ff67d113c19d049a9605d846922fa23c2c18174b",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-03T17:47:34Z",
       "updated_at": "2026-12-03T17:47:35Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-debugger-4.6.7.tgz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 48292,
       "digest": "sha256:f68807b5a0de34f352ba9b929b229bacba85896164690c65b8cf51317a9e0db8",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-03T17:47:26Z",
       "updated_at": "2026-12-03T17:47:27Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-docmanager-4.6.7.tgz"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 11243,
       "digest": "sha256:fd4468cb007a5401c147c6719bdb66f91d5733f552df2cc72059044af1e0b596",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-03T17:46:34Z",
       "updated_at": "2026-12-03T17:46:34Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-inspector-4.6.7.tgz"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 12865,
       "digest": "sha256:10c7f350f4867612ae19e797149210360095ab013406173e4e5530ba46b83415",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-03T17:46:38Z",
       "updated_at": "2026-12-03T17:46:38Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-launcher-4.6.7.tgz"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 6257,
       "digest": "sha256:1ea4ae5a040590215b2bd7ae4f9dc8405bc864131b5ccccba6ca523f342fd597",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-03T17:47:46Z",
       "updated_at": "2026-12-03T17:47:46Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-markdownviewer-extension-4.6.7.tgz"
@@ -2263,7 +2263,7 @@
       "state": "uploaded",
       "size": 23810,
       "digest": "sha256:64463d3dc5d7d60d0796ff110fdbcb3586ea63f7b65a1413e9a881bee57d54ca",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-03T17:47:28Z",
       "updated_at": "2026-12-03T17:47:28Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-mermaid-4.6.7.tgz"
@@ -2479,7 +2479,7 @@
       "state": "uploaded",
       "size": 5059,
       "digest": "sha256:c32b3fdf58481e7d593b58bcd21de8c866dc123ce9ccdab4294b6e96c9cfb932",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-03T17:47:36Z",
       "updated_at": "2026-12-03T17:47:36Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-nbformat-4.6.7.tgz"
@@ -2515,7 +2515,7 @@
       "state": "uploaded",
       "size": 284564,
       "digest": "sha256:223e29f505667a09bb7669143d017d92d2919c52f48c2c0a3a95ab3b5f0b5d5d",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-03T17:47:34Z",
       "updated_at": "2026-12-03T17:47:34Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-notebook-4.6.7.tgz"
@@ -2983,7 +2983,7 @@
       "state": "uploaded",
       "size": 255956,
       "digest": "sha256:e0e8645f25c42b7db9544e8237dc2293319761ff534226e6a2ae7c457f8579aa",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-03T17:46:45Z",
       "updated_at": "2026-12-03T17:46:45Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-services-7.6.7.tgz"
@@ -3019,7 +3019,7 @@
       "state": "uploaded",
       "size": 5327,
       "digest": "sha256:7fee2bdf4fe8d11f57eca5f854d8b0a960bbbb2c7fa2fd7e13d96213f419afe1",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-03T17:47:31Z",
       "updated_at": "2026-12-03T17:47:31Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-services-extension-4.6.7.tgz"
@@ -3055,7 +3055,7 @@
       "state": "uploaded",
       "size": 51511,
       "digest": "sha256:72e9d3555fd610d9180da2249f08e2cc2b9e7230f5f2a6fa0489089f41616acc",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-03T17:47:42Z",
       "updated_at": "2026-12-03T17:47:42Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-settingeditor-4.6.7.tgz"
@@ -3091,7 +3091,7 @@
       "state": "uploaded",
       "size": 17532,
       "digest": "sha256:7dc7eb29652a80b258054139a1d71a8b44e9b335bac1546cffc84d0404adf7cc",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-03T17:47:47Z",
       "updated_at": "2026-12-03T17:47:47Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-settingeditor-extension-4.6.7.tgz"
@@ -3163,7 +3163,7 @@
       "state": "uploaded",
       "size": 60607,
       "digest": "sha256:24b20284fd37322c0b7fc4e756cb2628ea8602327af511b95f1e2db479f93bfe",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-03T17:47:00Z",
       "updated_at": "2026-12-03T17:47:00Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-shortcuts-extension-5.4.7.tgz"
@@ -3631,7 +3631,7 @@
       "state": "uploaded",
       "size": 8815,
       "digest": "sha256:4ff5aa2624dd23f4da28de5df4e9e03e1ff1419150f850e34422e023704a5a7e",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-03T17:47:29Z",
       "updated_at": "2026-12-03T17:47:30Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-toc-extension-6.6.7.tgz"
@@ -3811,7 +3811,7 @@
       "state": "uploaded",
       "size": 226493,
       "digest": "sha256:6e4c710b3d8c273f64fbb6b2a4022e54991a5d7240d381e712cc4192afb3a288",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-03T17:47:22Z",
       "updated_at": "2026-12-03T17:47:23Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-ui-components-4.6.7.tgz"
@@ -3955,7 +3955,7 @@
       "state": "uploaded",
       "size": 4281,
       "digest": "sha256:b8ff1362e4d71673847fcf8d78b37c12f3fe04448cf8ab20645dd696439979df",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-03T17:47:21Z",
       "updated_at": "2026-12-03T17:47:21Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-workspaces-4.6.7.tgz"
@@ -3991,7 +3991,7 @@
       "state": "uploaded",
       "size": 21381,
       "digest": "sha256:9c1289819efe88ec78aa7bb5493dd57f0343143a2788a2d39e4590e6a17afee0",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-03T17:47:35Z",
       "updated_at": "2026-12-03T17:47:36Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-workspaces-extension-4.6.7.tgz"
