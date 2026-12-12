@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 11685,
       "digest": "sha256:cc7b6760ab452638e7695b98b50f780f1bf82dd23983c6e84a6ea15a9f29f231",
-      "download_count": 25,
+      "download_count": 26,
       "created_at": "2026-12-03T17:47:49Z",
       "updated_at": "2026-12-03T17:47:50Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/asset_shas.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 17348198,
       "digest": "sha256:82e0cf5e5b6e84783712a72248439089f8405f3d78ccae02f3a4e38d63584af3",
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2026-12-03T17:46:52Z",
       "updated_at": "2026-12-03T17:46:54Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.6.7/jupyterlab-4.6.7-py3-none-any.whl"
