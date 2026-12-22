@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 11685,
       "digest": "sha256:705bfee0f4f3f62f35794d1f0c397a62b7a975da13636f750a703176e0a483d2",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-12-14T15:28:31Z",
       "updated_at": "2026-12-14T15:28:32Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.7.0/asset_shas.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 17297141,
       "digest": "sha256:90370f33a822029fb5729f40a392883088b416cad3ad4611f44893b87cd20f39",
-      "download_count": 30,
+      "download_count": 33,
       "created_at": "2026-12-14T15:27:21Z",
       "updated_at": "2026-12-14T15:27:23Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.7.0/jupyterlab-4.7.0-py3-none-any.whl"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 29334381,
       "digest": "sha256:e8b3b8fc9a95bfaaf8e25fea0d4bd5eb7735a62eab3cc13d54e04ff985486baf",
-      "download_count": 22,
+      "download_count": 28,
       "created_at": "2026-12-14T15:28:29Z",
       "updated_at": "2026-12-14T15:28:31Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.7.0/jupyterlab-4.7.0.tar.gz"
