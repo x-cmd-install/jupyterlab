@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,469 · **Forks**: 4,241 · **Open issues**: 9,474 · **Contributors**: 720
+- **Stars**: 15,471 · **Forks**: 4,243 · **Open issues**: 9,474 · **Contributors**: 720
 
 ## Totals (cumulative)
 
-- **Releases**: 295 · **Merged PRs**: 9123 · **Open PRs**: 228 · **Closed issues**: 7156 · **Open issues**: 2318 · **Commits**: 27509
+- **Releases**: 295 · **Merged PRs**: 9123 · **Open PRs**: 233 · **Closed issues**: 7156 · **Open issues**: 2318 · **Commits**: 27509
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 6 | 141 | 81 | 26 | 28 | 155 |
-| last60d | 2026-10-23 | 11 | 319 | 107 | 77 | 51 | 498 |
-| 90d | 2026-09-23 | 11 | 412 | 115 | 110 | 62 | 585 |
-| last180d | 2026-06-25 | 20 | 607 | 134 | 171 | 83 | 758 |
-| 360d | 2025-12-27 | 38 | 1038 | 168 | 317 | 127 | 1314 |
-| last720d | 2025-01-01 | 73 | 1597 | 204 | 624 | 240 | 1252 |
+| 30d | 2026-11-23 | 6 | 134 | 85 | 25 | 28 | 155 |
+| last60d | 2026-10-24 | 11 | 318 | 112 | 76 | 51 | 498 |
+| 90d | 2026-09-24 | 11 | 411 | 120 | 110 | 62 | 585 |
+| last180d | 2026-06-26 | 20 | 604 | 138 | 166 | 83 | 758 |
+| 360d | 2025-12-28 | 38 | 1038 | 173 | 317 | 126 | 1314 |
+| last720d | 2025-01-02 | 73 | 1594 | 209 | 624 | 239 | 1252 |
 
 ## Release assets
 
@@ -190,4 +190,4 @@ Install metadata for jupyterlab lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:28:10Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:41:05Z._
