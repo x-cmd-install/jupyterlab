@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 17297141,
       "digest": "sha256:90370f33a822029fb5729f40a392883088b416cad3ad4611f44893b87cd20f39",
-      "download_count": 33,
+      "download_count": 34,
       "created_at": "2026-12-14T15:27:21Z",
       "updated_at": "2026-12-14T15:27:23Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.7.0/jupyterlab-4.7.0-py3-none-any.whl"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 29334381,
       "digest": "sha256:e8b3b8fc9a95bfaaf8e25fea0d4bd5eb7735a62eab3cc13d54e04ff985486baf",
-      "download_count": 28,
+      "download_count": 31,
       "created_at": "2026-12-14T15:28:29Z",
       "updated_at": "2026-12-14T15:28:31Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.7.0/jupyterlab-4.7.0.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 123041,
       "digest": "sha256:d571369e5768f066b6f2e1c85da4c86e924f245418a66c3c0086cd5453fa5918",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-12-14T15:28:21Z",
       "updated_at": "2026-12-14T15:28:21Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.7.0/jupyterlab-application-4.7.0.tgz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 6069,
       "digest": "sha256:724de3660ce8b8fc72355dda3db16b787a5aeb30b12dcbced7b00dbf29b0c81e",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-12-14T15:27:47Z",
       "updated_at": "2026-12-14T15:27:48Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.7.0/jupyterlab-audio-extension-4.7.0.tgz"
