@@ -14,15 +14,15 @@ x install jupyterlab
 
 ## 代码洞察
 
-合计: **315,889** 行代码（覆盖前 5 种语言、共 **1885** 个文件）。
+合计: **316,093** 行代码（覆盖前 5 种语言、共 **1887** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | TypeScript | 220,002 | 60,819 | 32,229 | 970 |
 | Json | 31,956 | 0 | 5 | 507 |
 | Tsx | 30,961 | 8,723 | 3,816 | 100 |
-| Python | 12,208 | 707 | 2,609 | 86 |
-| Css | 11,707 | 2,183 | 2,534 | 222 |
+| Python | 12,330 | 714 | 2,634 | 88 |
+| Css | 11,745 | 2,176 | 2,538 | 222 |
 
 ## OpenSSF Scorecard 评分
 
@@ -43,27 +43,27 @@ x install jupyterlab
 ## 发布
 
 - **最新版本**: `v4.7.0` (2026-12-14)
-- **最近提交**: 2026-12-21
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 111 个
 
 ## 流行度
 
-- **Star**: 15,471 · **Fork**: 4,243 · **开放 issue**: 9,474 · **贡献者**: 720
+- **Star**: 15,468 · **Fork**: 4,245 · **开放 issue**: 9,474 · **贡献者**: 720
 
 ## 累计统计
 
-- **发布数**: 295 · **已合并 PR**: 9123 · **开放 PR**: 233 · **已关闭 issue**: 7156 · **开放 issue**: 2318 · **提交数**: 27509
+- **发布数**: 295 · **已合并 PR**: 9125 · **开放 PR**: 231 · **已关闭 issue**: 7157 · **开放 issue**: 2317 · **提交数**: 27510
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 6 | 134 | 85 | 25 | 28 | 155 |
-| last60d | 2026-10-24 | 11 | 318 | 112 | 76 | 51 | 498 |
-| 90d | 2026-09-24 | 11 | 411 | 120 | 110 | 62 | 585 |
-| last180d | 2026-06-26 | 20 | 604 | 138 | 166 | 83 | 758 |
-| 360d | 2025-12-28 | 38 | 1038 | 173 | 317 | 126 | 1314 |
-| last720d | 2025-01-02 | 73 | 1594 | 209 | 624 | 239 | 1252 |
+| 30d | 2026-11-24 | 6 | 133 | 80 | 22 | 27 | 156 |
+| last60d | 2026-10-25 | 11 | 320 | 110 | 76 | 51 | 499 |
+| 90d | 2026-09-25 | 11 | 407 | 117 | 107 | 62 | 586 |
+| last180d | 2026-06-27 | 20 | 602 | 134 | 166 | 83 | 759 |
+| 360d | 2025-12-29 | 38 | 1040 | 171 | 317 | 125 | 1315 |
+| last720d | 2025-01-03 | 73 | 1596 | 207 | 624 | 239 | 1249 |
 
 ## Release 资产
 
@@ -181,6 +181,22 @@ x install jupyterlab
 | [jupyterlab-workspaces-extension-4.7.0.tgz](https://github.com/jupyterlab/jupyterlab/releases/download/v4.7.0/jupyterlab-workspaces-extension-4.7.0.tgz) | 21.1 KiB | `native/unknown` |
 | [metadata.json](https://github.com/jupyterlab/jupyterlab/releases/download/v4.7.0/metadata.json) | 332 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/jupyterlab) 上共有 **50** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**36** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `4.4.10+~3.1.0+~0.16.6+~cs1.4.4` | ⚠️ outdated |
+| Debian 14 | `4.4.10+~3.1.0+~0.16.6+~cs1.4.4` | ⚠️ outdated |
+| Debian 13 | `4.0.11+~cs11.25.27` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `4.0.11+~cs11.25.27` | ⚠️ outdated |
+| Arch | `4.7.0` | ✅ latest |
+| Homebrew | `4.7.0` | ✅ latest |
+| Fedora rawhide | `4.6.7` | ⚠️ outdated |
+| Void | `4.6.6` | ⚠️ outdated |
+| Alpine edge | `4.5.8` | ⚠️ outdated |
+
 ## 改进这些数据
 
 jupyterlab 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `jupyterlab` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -190,4 +206,4 @@ jupyterlab 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:41:08Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:55:20Z._
