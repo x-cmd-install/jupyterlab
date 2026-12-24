@@ -3667,7 +3667,7 @@
       "state": "uploaded",
       "size": 6427,
       "digest": "sha256:8a3d3b28b798128e47adf71ae89ef6c18b8b2e013b034d00732ceac284ed2345",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-14T15:26:58Z",
       "updated_at": "2026-12-14T15:26:58Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.7.0/jupyterlab-tooltip-4.7.0.tgz"
@@ -3955,7 +3955,7 @@
       "state": "uploaded",
       "size": 4338,
       "digest": "sha256:62db215c0fe4c2924bb52a7bb539116892df752b0da958359f5051ac8f01c15a",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-14T15:27:06Z",
       "updated_at": "2026-12-14T15:27:07Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.7.0/jupyterlab-workspaces-4.7.0.tgz"
