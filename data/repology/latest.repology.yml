@@ -56,7 +56,7 @@
   binname: jupyterlab
   visiblename: jupyterlab
   version: 4.5.8
-  origversion: 4.5.8-r0
+  origversion: 4.5.8-r1
   status: outdated
   summary: An extensible environment for interactive and reproducible computing, based on the Jupyter Notebook and Architecture.
   maintainers:
@@ -69,7 +69,7 @@
   binname: jupyterlab-pyc
   visiblename: jupyterlab-pyc
   version: 4.5.8
-  origversion: 4.5.8-r0
+  origversion: 4.5.8-r1
   status: outdated
   summary: Precompiled Python bytecode for jupyterlab
   maintainers:
@@ -104,25 +104,19 @@
   srcname: jupyterlab
   binname: jupyterlab
   visiblename: jupyterlab
-  version: 4.6.7
-  origversion: 4.6.7-1
-  status: outdated
+  version: 4.7.0
+  origversion: 4.7.0-1
+  status: newest
   summary: JupyterLab computational environment
   licenses:
     - LicenseRef-JupyterLab
-- repo: t2
+- repo: homebrew
   srcname: jupyterlab
   visiblename: jupyterlab
   version: 4.7.0
   origversion: null
   status: newest
-  summary: JupyterLab computational environment
-  maintainers:
-    - paul.manners@yahoo.com
-  licenses:
-    - BSD
-  categories:
-    - extra/tool
+  summary: Interactive environments for writing and running code
 - repo: fedora_44
   subrepo: updates
   srcname: jupyterlab
@@ -179,13 +173,6 @@
     - Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND (CC-BY-4.0 AND OFL-1.1 AND MIT) AND EPL-2.0 AND ISC AND (MPL-2.0 OR Apache-2.0) AND MIT
   categories:
     - Unspecified
-- repo: homebrew
-  srcname: jupyterlab
-  visiblename: jupyterlab
-  version: 4.7.0
-  origversion: null
-  status: newest
-  summary: Interactive environments for writing and running code
 - repo: manjaro_stable
   subrepo: extra
   srcname: jupyterlab
@@ -241,6 +228,19 @@
     - isaacyu@protonmail.com
   categories:
     - development
+- repo: t2
+  srcname: jupyterlab
+  visiblename: jupyterlab
+  version: 4.7.0
+  origversion: null
+  status: newest
+  summary: JupyterLab computational environment
+  maintainers:
+    - paul.manners@yahoo.com
+  licenses:
+    - BSD
+  categories:
+    - extra/tool
 - repo: vaur
   srcname: jupyterlab-git
   binname: jupyterlab-git
@@ -391,21 +391,6 @@
     - Unspecified
   vulnerable: true
 - repo: fedora_40
-  subrepo: release
-  srcname: jupyterlab
-  binnames:
-    - jupyterlab
-  visiblename: jupyterlab
-  version: 4.1.0
-  origversion: 4.1.0-1.fc40
-  status: legacy
-  summary: JupyterLab computational environment
-  licenses:
-    - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND (CC-BY-4.0 AND OFL-1.1 AND MIT) AND EPL-2.0 AND ISC AND (MPL-2.0 OR Apache-2.0) AND MIT AND Unlicense
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_40
   subrepo: updates
   srcname: jupyterlab
   binnames:
@@ -414,6 +399,21 @@
   version: 4.4.0
   origversion: 4.4.0-1.fc40
   status: outdated
+  summary: JupyterLab computational environment
+  licenses:
+    - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND (CC-BY-4.0 AND OFL-1.1 AND MIT) AND EPL-2.0 AND ISC AND (MPL-2.0 OR Apache-2.0) AND MIT AND Unlicense
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_40
+  subrepo: release
+  srcname: jupyterlab
+  binnames:
+    - jupyterlab
+  visiblename: jupyterlab
+  version: 4.1.0
+  origversion: 4.1.0-1.fc40
+  status: legacy
   summary: JupyterLab computational environment
   licenses:
     - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND (CC-BY-4.0 AND OFL-1.1 AND MIT) AND EPL-2.0 AND ISC AND (MPL-2.0 OR Apache-2.0) AND MIT AND Unlicense
@@ -451,21 +451,6 @@
     - Unspecified
   vulnerable: true
 - repo: fedora_42
-  subrepo: release
-  srcname: jupyterlab
-  binnames:
-    - jupyterlab
-  visiblename: jupyterlab
-  version: 4.3.6
-  origversion: 4.3.6-1.fc42
-  status: legacy
-  summary: JupyterLab computational environment
-  licenses:
-    - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND (CC-BY-4.0 AND OFL-1.1 AND MIT) AND EPL-2.0 AND ISC AND (MPL-2.0 OR Apache-2.0) AND MIT AND Unlicense
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_42
   subrepo: updates
   srcname: jupyterlab
   binnames:
@@ -474,6 +459,21 @@
   version: 4.4.10
   origversion: 4.4.10-2.fc42
   status: outdated
+  summary: JupyterLab computational environment
+  licenses:
+    - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND (CC-BY-4.0 AND OFL-1.1 AND MIT) AND EPL-2.0 AND ISC AND (MPL-2.0 OR Apache-2.0) AND MIT AND Unlicense
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: fedora_42
+  subrepo: release
+  srcname: jupyterlab
+  binnames:
+    - jupyterlab
+  visiblename: jupyterlab
+  version: 4.3.6
+  origversion: 4.3.6-1.fc42
+  status: legacy
   summary: JupyterLab computational environment
   licenses:
     - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND (CC-BY-4.0 AND OFL-1.1 AND MIT) AND EPL-2.0 AND ISC AND (MPL-2.0 OR Apache-2.0) AND MIT AND Unlicense
@@ -509,6 +509,23 @@
     - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND (CC-BY-4.0 AND OFL-1.1 AND MIT) AND EPL-2.0 AND ISC AND (MPL-2.0 OR Apache-2.0) AND MIT AND Unlicense
   categories:
     - Unspecified
+  vulnerable: true
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: jupyterlab
+  binnames:
+    - jupyterlab
+  visiblename: jupyterlab
+  version: 4.4.10+~3.1.0+~0.16.6+~cs1.4.4
+  origversion: 4.4.10+ds1+~3.1.0+~0.16.6+~cs1.4.4-4
+  status: outdated
+  maintainers:
+    - pkg-javascript-devel@lists.alioth.debian.org
+    - lolando@debian.org
+    - rouca@debian.org
+    - yadd@debian.org
+  categories:
+    - universe/misc
   vulnerable: true
 - repo: fedora_44
   subrepo: release
@@ -667,23 +684,6 @@
   maintainers:
     - debian-pan-maintainers@alioth-lists.debian.net
     - lolando@debian.org
-    - yadd@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
-  srcname: jupyterlab
-  binnames:
-    - jupyterlab
-  visiblename: jupyterlab
-  version: 4.4.10+~3.1.0+~0.16.6+~cs1.4.4
-  origversion: 4.4.10+ds1+~3.1.0+~0.16.6+~cs1.4.4-4
-  status: outdated
-  maintainers:
-    - pkg-javascript-devel@lists.alioth.debian.org
-    - lolando@debian.org
-    - rouca@debian.org
     - yadd@debian.org
   categories:
     - universe/misc
