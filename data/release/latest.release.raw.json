@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 17297141,
       "digest": "sha256:90370f33a822029fb5729f40a392883088b416cad3ad4611f44893b87cd20f39",
-      "download_count": 38,
+      "download_count": 47,
       "created_at": "2026-12-14T15:27:21Z",
       "updated_at": "2026-12-14T15:27:23Z",
       "browser_download_url": "https://github.com/jupyterlab/jupyterlab/releases/download/v4.7.0/jupyterlab-4.7.0-py3-none-any.whl"
