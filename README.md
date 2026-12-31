@@ -26,7 +26,7 @@ Total: **316,093** lines of code across **1887** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7 / 10**
+Overall score: **6.9 / 10**
 
 Lowest-scoring checks:
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,479 · **Forks**: 4,265 · **Open issues**: 9,483 · **Contributors**: 720
+- **Stars**: 15,479 · **Forks**: 4,267 · **Open issues**: 9,484 · **Contributors**: 720
 
 ## Totals (cumulative)
 
-- **Releases**: 295 · **Merged PRs**: 9125 · **Open PRs**: 258 · **Closed issues**: 7158 · **Open issues**: 2325 · **Commits**: 27510
+- **Releases**: 295 · **Merged PRs**: 9125 · **Open PRs**: 260 · **Closed issues**: 7158 · **Open issues**: 2326 · **Commits**: 27510
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 6 | 74 | 85 | 3 | 33 | 49 |
-| last60d | 2026-10-31 | 9 | 261 | 134 | 64 | 57 | 414 |
-| 90d | 2026-10-01 | 11 | 379 | 142 | 97 | 68 | 572 |
-| last180d | 2026-07-03 | 18 | 592 | 161 | 159 | 90 | 749 |
-| 360d | 2026-01-04 | 38 | 1036 | 196 | 317 | 134 | 1299 |
-| last720d | 2025-01-09 | 71 | 1588 | 234 | 619 | 247 | 1242 |
+| 30d | 2026-12-01 | 5 | 63 | 85 | 3 | 34 | 49 |
+| last60d | 2026-11-01 | 9 | 261 | 136 | 64 | 58 | 414 |
+| 90d | 2026-10-02 | 11 | 377 | 144 | 97 | 68 | 572 |
+| last180d | 2026-07-04 | 18 | 592 | 163 | 159 | 91 | 749 |
+| 360d | 2026-01-05 | 38 | 1035 | 198 | 317 | 135 | 1299 |
+| last720d | 2025-01-10 | 71 | 1587 | 236 | 619 | 248 | 1241 |
 
 ## Release assets
 
@@ -190,4 +190,4 @@ Install metadata for jupyterlab lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:34:51Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:32:18Z._
